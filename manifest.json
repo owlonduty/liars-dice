@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-12-29T19:23:12.578117Z",
+  "rule_version": "liars-dice-v1",
+  "seed_sha256": "15eaff553d4163a108eab865359b01c397ff3a859fdcbb997c74c4fb1d1be644",
+  "prompt_sha256": "c572fb25673ec3f7fa6f16ddd16513cac62c8fb009d9b63bb179f09328df6085",
+  "pilot_hands_sha256": "3af7696bf14c0f908e5205ac80c89e011cff935cb9fdd227972fc4dde9d5dd01",
+  "final_hands_sha256": "530a1da36d636b360dfa24cd49d5f79939515dc7f212d6f2c56552203309ff81",
+  "referee_sha256": "dce60a42a6fd2dbe305ba5b1d4c2fa61fa2fa94917634b8477e34831f50b0b00",
+  "lineup": [
+    {
+      "player_id": "neon",
+      "model_id": "google/gemini-4-neon",
+      "pinned_tag": "google-ai-studio"
+    },
+    {
+      "player_id": "opus",
+      "model_id": "anthropic/claude-opus-5.6",
+      "pinned_tag": "anthropic"
+    },
+    {
+      "player_id": "sol",
+      "model_id": "openai/gpt-6.2-sol",
+      "pinned_tag": "openai"
+    },
+    {
+      "player_id": "grok",
+      "model_id": "x-ai/grok-4.7",
+      "pinned_tag": "xai"
+    }
+  ],
+  "effort": "medium",
+  "max_tokens": 12288
+}
